@@ -9,7 +9,7 @@ page.pause( )
 
 });
 
-test.only('Test CheckBox', async ({page}) =>{
+test('Test CheckBox', async ({page}) =>{
 const web = "https://www.tutorialspoint.com/selenium/practice/check-box.php"
 await page.goto (web)
 const checkbox = page.locator('#c_bs_2')
