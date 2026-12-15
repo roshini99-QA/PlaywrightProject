@@ -22,7 +22,7 @@ test('Test check and uncheck option',async({page})=>{
 });
 
 // lable[text()= 'Male']
-test.only ('Test radio button',async({page}) =>{
+test ('Test radio button',async({page}) =>{
 const website = "https://www.tutorialspoint.com/selenium/practice/selenium_automation_practice.php"
 await page.goto(website)
 await page.locator("#gender").click()
